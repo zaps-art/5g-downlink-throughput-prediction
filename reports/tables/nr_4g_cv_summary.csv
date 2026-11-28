@@ -1,0 +1,4 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+nr_4g,HistGB (context only),24863,64,5,15.255370827882691,5.311310773393288,-0.0337127026100763,StratifiedGroupKFold
+nr_4g,HistGB (radio + context),24863,64,5,15.487436463313644,5.284622716846833,-0.0654017126612367,StratifiedGroupKFold
+nr_4g,"LightGBM Tweedie (primary, default)",24863,64,5,14.754234692384433,4.159518490074977,0.0330863528198294,StratifiedGroupKFold

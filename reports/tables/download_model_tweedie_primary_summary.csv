@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+download,"LightGBM Tweedie (primary, default)",41360,21,21,68.66182379929737,37.62691621705384,-0.004587035728099487,LeaveOneTraceOut

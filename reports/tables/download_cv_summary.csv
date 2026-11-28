@@ -1,0 +1,5 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+download,Condition mean (mobility),41360,21,21,66.31886604914317,45.122694300470265,0.0628025830831715,LeaveOneTraceOut
+download,HistGB (context only),41360,21,21,66.14383700383347,43.90593780684045,0.0677429662840565,LeaveOneTraceOut
+download,HistGB (radio + context),41360,21,21,67.43913857658424,44.59169973774865,0.0308724766235314,LeaveOneTraceOut
+download,"LightGBM Tweedie (primary, default)",41360,21,21,68.66182379929737,37.62691621705384,-0.0045870357280994,LeaveOneTraceOut

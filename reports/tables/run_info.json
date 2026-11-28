@@ -1,0 +1,40 @@
+{
+  "selected_model": "HistGB (context only)",
+  "family": "context",
+  "n_train_traces": 66,
+  "n_test_traces": 17,
+  "n_train_rows": 99997,
+  "n_test_rows": 27180,
+  "n_features": 5,
+  "selection_rule": "RMSE within 1 fold-SD, then fewest features, then lowest MAE",
+  "selection_threshold": 41.76423763551922,
+  "best_cv_rmse_model": "LightGBM Tweedie (tuned)",
+  "eligible_models": [
+    "LightGBM Tweedie (tuned)",
+    "HistGB (tuned)",
+    "LightGBM (L2, default)",
+    "HistGB (default)",
+    "LightGBM Tweedie (default)",
+    "Linear (context only)",
+    "HistGB (context only)"
+  ],
+  "top_trace_sse_share": 0.7892724489983887,
+  "top3_trace_sse_share": 0.9524045796338874,
+  "histgb_best_params": {
+    "model__l2_regularization": "1.0825862263250643",
+    "model__learning_rate": "0.013321619075461566",
+    "model__max_iter": "351",
+    "model__max_leaf_nodes": "50",
+    "model__min_samples_leaf": "134"
+  },
+  "tweedie_best_params": {
+    "model__colsample_bytree": "0.8667066861782671",
+    "model__learning_rate": "0.04033168299054586",
+    "model__min_child_samples": "102",
+    "model__n_estimators": "491",
+    "model__num_leaves": "15",
+    "model__reg_lambda": "0.01826894228153233",
+    "model__subsample": "0.745484308377049",
+    "model__tweedie_variance_power": "1.5561574163343037"
+  }
+}

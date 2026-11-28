@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+alltraces,Linear (full features),381531,83,30,38.98424695863471,20.326560216364953,0.20857560361052674,StratifiedGroupKFold

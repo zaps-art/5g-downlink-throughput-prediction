@@ -1,0 +1,9 @@
+dataset,model,excluded_trace,RMSE,MAE,R2,folding
+alltraces,Dummy (mean),Download/Static/B_2020.02.27_18.39.27,39.36891366484994,20.019006019917388,-0.01036844364048517,StratifiedGroupKFold
+alltraces,Condition mean (app x mobility),Download/Static/B_2020.02.27_18.39.27,35.01894827283765,14.67047135593601,0.2005724538425636,StratifiedGroupKFold
+alltraces,Linear (full features),Download/Static/B_2020.02.27_18.39.27,35.25046639826339,18.35992393081837,0.1899671224281837,StratifiedGroupKFold
+alltraces,HistGB (context only),Download/Static/B_2020.02.27_18.39.27,34.84330317752934,14.198936364608972,0.2085717452118705,StratifiedGroupKFold
+alltraces,LightGBM Tweedie (tuned),Download/Static/B_2020.02.27_18.39.27,32.632922049912985,12.092358070698333,0.30579963374336316,StratifiedGroupKFold
+alltraces,"LightGBM Tweedie (context only, default)",Download/Static/B_2020.02.27_18.39.27,34.8622998211319,14.195112168712676,0.20770853320053606,StratifiedGroupKFold
+alltraces,"LightGBM Tweedie (primary, default)",Download/Static/B_2020.02.27_18.39.27,33.623796402847965,11.505359202496603,0.26300183606004013,StratifiedGroupKFold
+alltraces,HistGB (33 features),Download/Static/B_2020.02.27_18.39.27,33.79388571794964,14.5478957987135,0.2555266198120555,StratifiedGroupKFold

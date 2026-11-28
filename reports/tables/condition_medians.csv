@@ -1,0 +1,5 @@
+app,mobility,DL_bitrate_mbps
+download,car,8.599
+download,static,32.7785
+streaming,car,0.271
+streaming,static,0.278

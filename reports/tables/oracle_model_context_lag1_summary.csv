@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+oracle,"HistGB (context + lag1, oracle)",254188,83,10,20.130133916624697,7.2219506192045,0.7890992275868325,StratifiedGroupKFold

@@ -1,0 +1,2 @@
+dataset,worst_trace_id,definition
+alltraces,Download/Static/B_2020.02.27_18.39.27,largest mean SSE under HistGB (context only)

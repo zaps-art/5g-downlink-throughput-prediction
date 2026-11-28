@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+alltraces,HistGB (33 features),381531,83,30,37.99605478824821,16.703507802263065,0.248189918756207,StratifiedGroupKFold

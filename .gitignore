@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset: not redistributed with this repository
+data/raw/
+
+# Regenerable intermediate datasets
+data/interim/*.parquet
+
+# Notebook execution caches
+notebooks/*.nbconvert.ipynb
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Private project handbook
+*.pdf

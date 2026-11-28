@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+download,Condition mean (mobility),41360,21,21,66.31886604914317,45.122694300470265,0.06280258308317155,LeaveOneTraceOut

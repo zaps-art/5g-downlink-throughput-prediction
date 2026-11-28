@@ -1,0 +1,13 @@
+reference,comparator,metric,diff_mean,diff_std
+HistGB (context only),Condition mean (app x mobility),RMSE,0.20230291911788942,0.9315033355372344
+HistGB (context only),Dummy (mean),RMSE,-4.838257025015796,2.8442411405498644
+HistGB (context only),LightGBM Tweedie (tuned),RMSE,1.0721856715446745,2.8550308628262755
+HistGB (context only),Linear (full features),RMSE,-0.5755680577307178,1.2122986296112754
+HistGB (context only),Condition mean (app x mobility),MAE,-0.28774966824679415,0.7309170734135869
+HistGB (context only),Dummy (mean),MAE,-5.552211506104459,1.6812640450509084
+HistGB (context only),LightGBM Tweedie (tuned),MAE,2.161376544799475,0.9699532451583746
+HistGB (context only),Linear (full features),MAE,-4.1531177901915175,1.367352139346164
+HistGB (context only),Condition mean (app x mobility),R2,-0.011043789001972597,0.044952878139642355
+HistGB (context only),Dummy (mean),R2,0.21161618477949545,0.09244331628167088
+HistGB (context only),LightGBM Tweedie (tuned),R2,-0.06757760460821119,0.12106391718471117
+HistGB (context only),Linear (full features),R2,0.024158811484657934,0.055596829280822144

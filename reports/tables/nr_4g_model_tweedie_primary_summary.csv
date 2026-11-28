@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+nr_4g,"LightGBM Tweedie (primary, default)",24863,64,5,14.754234692384431,4.159518490074977,0.03308635281982941,StratifiedGroupKFold

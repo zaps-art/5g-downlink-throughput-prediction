@@ -1,0 +1,4 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+oracle,Lag1 throughput (oracle),254188,83,10,20.831218103053367,6.95503882165956,0.7741530789619121,StratifiedGroupKFold
+oracle,"HistGB (context only, same rows)",254188,83,10,38.17354082728761,16.539207137545468,0.2415800774790849,StratifiedGroupKFold
+oracle,"HistGB (context + lag1, oracle)",254188,83,10,20.130133916624697,7.2219506192045,0.7890992275868325,StratifiedGroupKFold

@@ -1,0 +1,4 @@
+model,CV_RMSE,Heldout_RMSE
+Condition mean (app x mobility),36.733169251140666,40.919254910801406
+HistGB (app + mobility + Speed),37.33298312812889,41.37388149559686
+HistGB (context only),36.85987793632704,41.15125312780312

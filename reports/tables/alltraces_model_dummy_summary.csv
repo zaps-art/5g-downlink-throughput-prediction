@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+alltraces,Dummy (mean),381531,83,30,44.045083002631515,22.208780260811142,-0.01024334926334114,StratifiedGroupKFold

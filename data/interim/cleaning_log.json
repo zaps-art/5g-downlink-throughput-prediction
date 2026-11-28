@@ -1,0 +1,18 @@
+{
+  "rows_in": "188711",
+  "traces_in": "83",
+  "bad_timestamps": "0",
+  "missing_target": "0",
+  "negative_target": "0",
+  "impossible_RSRP": "73",
+  "impossible_RSRQ": "14232",
+  "impossible_SNR": "3",
+  "impossible_CQI": "0",
+  "impossible_RSSI": "0",
+  "dropped_mostly_missing_cols": "5",
+  "dropped_cols": "PINGAVG,PINGMIN,PINGMAX,PINGSTDEV,PINGLOSS",
+  "exact_duplicates_dropped": "1575",
+  "same_second_samples": "12728",
+  "rows_out": "187136",
+  "traces_out": "83"
+}

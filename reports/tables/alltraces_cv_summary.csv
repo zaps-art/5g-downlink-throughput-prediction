@@ -1,0 +1,9 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+alltraces,Dummy (mean),381531,83,30,44.04508300263152,22.208780260811142,-0.0102433492633411,StratifiedGroupKFold
+alltraces,Condition mean (app x mobility),381531,83,30,38.15997219585919,16.88243168556389,0.2416892132732775,StratifiedGroupKFold
+alltraces,Linear (full features),381531,83,30,38.98424695863471,20.326560216364957,0.2085756036105267,StratifiedGroupKFold
+alltraces,HistGB (context only),381531,83,30,38.00641730733223,16.432223005325316,0.2477797862456345,StratifiedGroupKFold
+alltraces,LightGBM Tweedie (tuned),381531,83,30,38.25270767635225,14.593122252808286,0.2379990762553842,StratifiedGroupKFold
+alltraces,"LightGBM Tweedie (context only, default)",381531,83,30,38.022869875242485,16.42866674017924,0.2471283892587172,StratifiedGroupKFold
+alltraces,"LightGBM Tweedie (primary, default)",381531,83,30,39.68523498018187,14.22613999198885,0.17985801157521597,StratifiedGroupKFold
+alltraces,HistGB (33 features),381531,83,30,37.99605478824821,16.703507802263065,0.248189918756207,StratifiedGroupKFold

@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+nr_only,HistGB (radio + context),103520,83,5,42.77888635551681,19.53796254372923,0.20362699299369758,StratifiedGroupKFold

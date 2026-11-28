@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+alltraces,Condition mean (app x mobility),381531,83,30,38.15997219585919,16.88243168556389,0.24168921327327753,StratifiedGroupKFold

@@ -1,0 +1,4 @@
+model,features,source,RMSE,MAE,R2,within_R2
+HistGB (context only) [cached],5,cached held-out predictions,41.15125312780312,19.98668519406279,0.3169229408794777,-0.040598465736073175
+LightGBM Tweedie (tuned),33,held-out predictions from stored parameters; no search,50.03587160403846,19.979931345312036,-0.009872414483931502,-0.53843797133838
+"HistGB (33 features, stored params)",33,held-out predictions from stored parameters; no search,47.66507966006246,19.483078918287596,0.08355961994780037,-0.39610376411812886

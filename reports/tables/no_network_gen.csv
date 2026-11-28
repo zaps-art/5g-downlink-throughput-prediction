@@ -1,0 +1,2 @@
+model,features,n_features,n_train_rows,n_test_rows,RMSE,MAE,R2,within_R2,fit_s
+"HistGB (context minus network_gen, fixed params)",app + mobility + Speed + speed_bucket,4,99997,27180,41.37388149559686,20.906833670180582,0.30951205178243146,-0.05188820196884247,5.7161486000113655

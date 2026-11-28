@@ -1,0 +1,2 @@
+dataset,model,n_predictions,n_traces,n_folds,RMSE,MAE,R2,folding
+nr_4g,HistGB (context only),24863,64,5,15.255370827882693,5.311310773393288,-0.033712702610076306,StratifiedGroupKFold
